@@ -1,3 +1,4 @@
 vless://fa68695f-0b9a-444b-9c7a-654cdc44203d@d6ae3ft.pl4.nodegate.club:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=d6ae3ft.pl4.nodegate.club&security=reality&pbk=Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0&sid=187fa174c9540a27#🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 SK
+vless://55bd4521-3f45-4749-9855-6f37d0140984@33999at.de22.hopnode.icu:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q&sid=217d9020b82aa769&sni=33999at.de22.hopnode.icu#🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 SK
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@156.146.40.194:989 #🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 SK
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@188.123.123.133:989#🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 SK
