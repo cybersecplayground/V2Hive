@@ -1,1 +1,1 @@
-vless://9360ee71-271c-40f2-9252-579aa5b5ccc5@195.10.205.225:8503?flow=xtls-rprx-vision&security=tls&sni=tuzema.karzino-connected.com&alpn=h2,http/1.1&fp=chrome#🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 ME
+vless://9360ee71-271c-40f2-9252-579aa5b5ccc5@195.10.205.225:8503?security=tls&alpn=h2,http/1.1&encryption=none&insecure=0&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=tuzema.karzino-connected.com#🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 ME
