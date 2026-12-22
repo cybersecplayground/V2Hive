@@ -6,5 +6,4 @@ vless://f2309653-bfe7-43ff-83fc-784b06210bfa@78.159.131.23:443/?type=tcp&encrypt
 vless://71e0492e-9dc5-4fef-891b-15c983934886@185.177.238.40:443?security=reality&encryption=none&pbk=pgG2grngQEtOFJImLfz0AEm-O2IodM2jCY4aMCYQI1U&headerType=none&fp=chrome&spx=/sinavm-sinavm&type=tcp&flow=xtls-rprx-vision&sni=alban.normbot.ru&sid=505adbea98a0b5fe#🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 AL
 ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw@31.171.153.178:989 #🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 AL
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKR3Y2MTZoTVdkamZ1WjAwallmcTdYa0JISlpyT0JyZw==@87.121.162.249:443#🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 AL
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphNTAxYzgyYzcyZDc5MGI4@b5d28a9.sd.gladns.com:8474 #🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 AL
 ss://YWVzLTI1Ni1nY206dHhtSzlXaHdQNldQaFA3aHFTQkxWeHBO@31.171.153.133:34687#🚀 @LetsGetVPN @CyberSecPlayground | 🌍 🌍 AL
